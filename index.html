@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <form class="form" action="https://echo.htmlacademy.ru">
+        <div class="form__box">
+            <label class="form__label" for="name">Ism:</label>
+            <input name="name" class="form__item form__input" id="name" type="text" placeholder="first name">
+        </div>
+        <div class="form__box">
+            <label class="form__label" for="name2">Email:</label>
+            <input name="email" class="form__item form__input" id="name2" type="email" placeholder="web mail" required>
+        </div>
+        <div class="form__box">
+            <label class="form__label" for="phone">Telefon raqam:</label>
+            <input name="tel" class="form__item form__input" id="phone" type="tel" placeholder="+998 20 020 20 20">
+        </div>
+        <div class="form__box">
+            <label class="form__label" for="code">Password:</label>
+            <input name="password" class="form__item form__input" id="code" type="password" placeholder="********">
+        </div>
+        <div class="form__box">
+            <label class="form__label" for="bdate">Tug'ilgan kun:</label>
+            <input name="birth_date" class="form__item form__input" id="bdate" type="date">
+        </div>
+        <div class="form__box">
+            <label class="form__label" for="region">Hudud:</label>
+            <select name="region" id="region" class="form__item form__select">
+                <option value="O'zbekiston">O'zbekiston</option>
+                <option value="Rossiya">Rossiya</option>
+                <option value="Ispaniya">Ispaniya</option>
+                <option value="Germaniya">Germaniya</option>
+            </select>
+        </div>
+        <div class="form__box">
+            <label class="form__label" for="comment">Izoh:</label>
+            <textarea name="comment" id="comment" class="form__item form__area" placeholder="matn yozing"></textarea>
+        </div>
+        <div class="form__box">
+            <h2 class="form__title">Jinsingiz:</h2>
+            <div class="form__part">
+                <input class="form__inp" name="gender" value="male" id="male" type="radio">
+                <label class="form__lbl" for="male">Erkak</label>
+            </div>
+            <div class="form__part">
+                <input class="form__inp" name="gender" value="female" id="female" type="radio">
+                <label class="form__lbl" for="female">Ayol</label>
+            </div>
+        </div>
+        <div class="form__box">
+            <h2 class="form__title">Yoqtirgan mashg'ulotingiz:</h2>
+            <div class="form__part">
+                <input class="form__inp" name="hobby" value="soccer" id="soccer" type="checkbox" checked>
+                <label class="form__lbl" for="soccer">Futbol</label>
+            </div>
+            <div class="form__part">
+                <input class="form__inp" name="hobby" value="reading" id="reading" type="checkbox">
+                <label class="form__lbl" for="reading">Kitob o'qish</label>
+            </div>
+            <div class="form__part">
+                <input class="form__inp" name="hobby" value="sleep" id="sleep" type="checkbox">
+                <label class="form__lbl" for="sleep">Uxlash</label>
+            </div>
+        </div>
+        <button class="form__button">Ro'yxatdan o'tish</button>
+    </form>
+</body>
+</html>

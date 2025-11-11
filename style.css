@@ -1,0 +1,77 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+}
+body {
+    font-family: "Open Sans", sans-serif;
+}
+input, button, textarea, select, option {
+    font-family: inherit;
+}
+img {
+    max-width: 100%;
+    height: auto;
+    vertical-align: middle;
+}
+.form {
+    width: 600px;
+    margin: 40px auto;
+    box-shadow: 0 0 15px black;
+    padding: 36px;
+    border-radius: 10px;
+}
+.form__box {
+    margin-bottom: 15px;
+}
+.form__label {
+    font-size: 22px;
+    margin-bottom: 5px;
+}
+.form__item {
+    width: 100%;
+    font-size: 20px;
+    border: 2px solid dodgerblue;
+    border-radius: 5px;
+    padding: 2px 4px;
+}
+.form__item::placeholder {
+    color: skyblue;
+}
+.form__item:focus, .form__inp:focus {
+    outline: none;
+    box-shadow: 0 0 10px dodgerblue;
+}
+.form__area {
+    height: 150px;
+}
+.form__title {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+.form__part {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+    gap: 5px;
+}
+.form__inp {
+    width: 25px;
+    height: 25px;
+}
+.form__lbl {
+    font-size: 18px;
+}
+.form__button {
+    width: 100%;
+    border: 0;
+    font-size: 23px;
+    padding: 6px;
+    background-color: dodgerblue;
+    color: white;
+    border-radius: 6px;
+}
+.form__button:focus {
+    outline: 0;
+    box-shadow: 0 0 10px green;
+    background-color: black;
+}
